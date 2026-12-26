@@ -4,19 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ร้านกาแฟริมทาง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chonburi&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>ร้านกาแฟริมทาง</h1>
-  <p>กาแฟคั่วเองทุกเช้า เสิร์ฟพร้อมขนมอบจากเตา</p>
-  <p class="new">ใหม่: โคลด์บรูว์ส้ม แก้วละ 85 บาท</p>
-  <dl>
-    <dt>เปิดทุกวัน</dt>
-    <dd>07:00–17:00 น.</dd>
-    <dt>เมนูแนะนำ</dt>
-    <dd>ลาเต้เย็น</dd>
-  </dl>
-</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="iced" viewBox="0 0 78 106">
+    <path d="M44 2l8-1-6 42h-7z" fill="#1f5a43"/>
+    <path d="M9 24h60l-7 74a7 7 0 0 1-7 6H23a7 7 0 0 1-7-6z" fill="#e4f1f0"/>
+    <path d="M11 38h56l-5 59a5 5 0 0 1-5 4H21a5 5 0 0 1-5-4z" fill="var(--low)"/>
+    <path d="M11 38h56l-2.4 27c-9 7-17-3-26 2s-17 3-25-2z" fill="var(--top)"/>
+    <rect x="18" y="33" width="17" height="17" rx="4" transform="rotate(-12 26 41)" fill="#fff" opacity=".6"/>
+    <rect x="42" y="36" width="16" height="16" rx="4" transform="rotate(14 50 44)" fill="#fff" opacity=".5"/>
+    <rect x="5" y="19" width="68" height="8" rx="4" fill="#fff"/>
+    <rect x="5" y="19" width="68" height="8" rx="4" fill="#1f5a43" opacity=".18"/>
+  </symbol>
+  <symbol id="hot" viewBox="0 0 78 106">
+    <path d="M27 40c-7-9 6-13 0-23M43 40c-7-9 6-13 0-23" fill="none" stroke="#b9a596" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 58h7a11 11 0 0 1 0 22h-8" fill="none" stroke="#1f5a43" stroke-width="6"/>
+    <path d="M9 50h50v22a23 23 0 0 1-23 23h-4A23 23 0 0 1 9 72z" fill="#1f5a43"/>
+    <ellipse cx="34" cy="50" rx="25" ry="6" fill="#6b3a1e"/>
+    <rect x="3" y="95" width="62" height="7" rx="3.5" fill="#143d2e"/>
+  </symbol>
+  <symbol id="croissant" viewBox="0 0 78 106">
+    <path d="M4 82c-2-26 14-46 35-46s37 20 35 46c-1 8-9 8-13 2-5-9-12-14-22-14s-17 5-22 14c-4 6-12 6-13-2z" fill="#d98a3a"/>
+    <path d="M25 40l5 31c-6 2-10 6-13 11zM53 40l-5 31c6 2 10 6 13 11z" fill="#b96a24"/>
+    <path d="M31 37h16l-3 33H34z" fill="#eaa657"/>
+  </symbol>
+</svg>
+
+<div class="hero">
+  <svg class="scene" viewBox="0 0 1600 700" aria-hidden="true">
+    <circle cx="735" cy="120" r="62" fill="#ffd27a"/>
+    <path d="M0 520c190-90 360-70 560-20s420-120 640-70 270 40 400 10v260H0z" fill="#9cc7a4"/>
+    <path d="M0 575c260-70 520-20 800-30s520-60 800-10v165H0z" fill="#6ca982"/>
+    <path d="M0 612h1600v88H0z" fill="#55504c"/>
+    <path d="M40 654h110M250 654h110M460 654h110M670 654h110M880 654h110M1090 654h110M1300 654h110M1510 654h90" stroke="#f6e6c8" stroke-width="7"/>
+    <!-- tree -->
+    <path d="M1507 612l8-190h20l8 190z" fill="#6b3f25"/>
+    <circle cx="1525" cy="330" r="112" fill="#2f7a58"/><circle cx="1450" cy="400" r="70" fill="#28694c"/><circle cx="1590" cy="410" r="76" fill="#28694c"/>
+    <!-- stall -->
+    <path d="M868 262h16v352h-16zM1390 262h16v352h-16z" fill="#4a2a18"/>
+    <path d="M884 262h506v190H884z" fill="#7a4627"/>
+    <path d="M920 330h210v10H920z" fill="#4a2a18"/>
+    <path d="M936 296h24v34h-24zM970 304h20v26h-20zM1002 290h28v40h-28z" fill="#f0d9b0"/>
+    <path d="M1044 300h26v30h-26z" fill="#ef7d22"/><path d="M1082 306h30v24h-30z" fill="#bfe0e2"/>
+    <!-- lamps -->
+    <path d="M1190 262v34M1300 262v34" stroke="#2c1b12" stroke-width="4"/>
+    <path d="M1168 318a22 22 0 0 1 44 0zM1278 318a22 22 0 0 1 44 0z" fill="#143d2e"/>
+    <circle cx="1190" cy="320" r="9" fill="#ffe9a8"/><circle cx="1300" cy="320" r="9" fill="#ffe9a8"/>
+    <!-- espresso machine -->
+    <rect x="1196" y="362" width="166" height="26" rx="8" fill="#d6dcdb"/><rect x="1208" y="388" width="142" height="44" fill="#a9b5b3"/><rect x="1196" y="432" width="166" height="18" rx="5" fill="#d6dcdb"/>
+    <path d="M1236 388h22v14h-22zM1300 388h22v14h-22z" fill="#2c1b12"/><circle cx="1220" cy="375" r="5" fill="#ef7d22"/>
+    <!-- on the counter -->
+    <use href="#iced" x="930" y="353" width="72" height="98" style="--low:#f2dcc0;--top:#8a4f2b"/>
+    <use href="#hot" x="1024" y="372" width="60" height="82"/>
+    <use href="#croissant" x="1098" y="376" width="70" height="95"/>
+    <!-- counter -->
+    <path d="M846 450h582v22H846z" fill="#4a2a18"/>
+    <path d="M862 472h550v142H862z" fill="#1f5a43"/>
+    <path d="M940 472v142M1018 472v142M1096 472v142M1174 472v142M1252 472v142M1330 472v142" stroke="#143d2e" stroke-width="3"/>
+    <!-- awning -->
+    <path d="M876 150h522l44 104H832z" fill="#fffaf1"/>
+    <path d="M876 150h65.300l-21.800 104H832zM1006.500 150h65.300l-10.900 104h-76.300zM1137 150h65.300l10.900 104H1137zM1267.500 150h65.300l32.700 104h-76.300z" fill="#ef7d22"/>
+    <path d="M832 254h76.300a38.100 34 0 0 1-76.300 0zM984.600 254h76.300a38.100 34 0 0 1-76.300 0zM1137 254h76.300a38.100 34 0 0 1-76.300 0zM1289.400 254h76.300a38.100 34 0 0 1-76.300 0z" fill="#d9660f"/>
+    <path d="M908.300 254h76.300a38.100 34 0 0 1-76.300 0zM1060.900 254h76.300a38.100 34 0 0 1-76.300 0zM1213.300 254h76.300a38.100 34 0 0 1-76.300 0zM1365.700 254h76.300a38.100 34 0 0 1-76.300 0z" fill="#efe2cb"/>
+  </svg>
+
+  <header>
+    <a class="brand" href="/">ริมทาง</a>
+    <nav><a href="#menu">เมนู</a><a href="#visit">เวลาเปิดร้าน</a></nav>
+  </header>
+
+  <div class="words">
+    <h1>ร้านกาแฟ<br>ริมทาง</h1>
+    <p>กาแฟคั่วเองทุกเช้า เสิร์ฟพร้อมขนมอบจากเตา<br>แวะพักก่อนไปต่อ</p>
+    <a class="button" href="#menu">ดูเมนู</a>
+  </div>
+</div>
+
+<ul class="menu" id="menu">
+  <li><svg aria-hidden="true" style="--low:#f2dcc0;--top:#8a4f2b"><use href="#iced"/></svg><div><h2>ลาเต้เย็น</h2><p>นมสด กาแฟคั่วกลาง</p><b>75 บาท</b></div></li>
+  <li><svg aria-hidden="true"><use href="#hot"/></svg><div><h2>อเมริกาโน่ร้อน</h2><p>หอมเข้ม ไม่ใส่น้ำตาล</p><b>60 บาท</b></div></li>
+  <li><svg aria-hidden="true"><use href="#croissant"/></svg><div><h2>ครัวซองต์เนยสด</h2><p>อบใหม่ทุกเช้า</p><b>65 บาท</b></div></li>
+</ul>
+
+<footer id="visit"><span><strong>เปิดทุกวัน</strong> 07:00–17:00 น.</span><span>มีที่จอดรถหน้าร้าน</span></footer>
+
 </body>
 </html>
